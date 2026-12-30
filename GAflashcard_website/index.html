@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GAflashcard — Daily Bank &amp; SSC Current Affairs</title>
+  <meta name="description" content="Daily short current affairs flashcards and monthly PDF compilations for Bank (IBPS, SBI, RBI) and SSC aspirants." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="./" class="brand-logo" id="brand-name">GAflashcard</a>
+        <p class="brand-tagline" id="brand-tagline">Daily Short Current Affairs &amp; Monthly Capsules for Bank &amp; SSC Aspirants</p>
+      </div>
+      <div class="header-actions">
+        <nav class="main-nav" aria-label="Primary">
+          <button class="nav-btn active" data-view="daily" id="tab-daily">Daily News</button>
+          <button class="nav-btn" data-view="monthly" id="tab-monthly">Monthly Capsules</button>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">☾</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="view-daily" class="view active">
+      <div class="toolbar date-bar">
+        <div class="date-controls">
+          <button class="btn btn-secondary" id="btn-prev-day" title="Previous available day">&larr; Prev</button>
+          <label class="date-picker-wrap">
+            <span class="sr-only">Select Date</span>
+            <input type="date" id="date-picker" />
+          </label>
+          <button class="btn btn-secondary" id="btn-next-day" title="Next available day">Next &rarr;</button>
+          <button class="btn btn-outline" id="btn-latest-day">Latest</button>
+        </div>
+        <div class="date-meta-actions">
+          <span class="date-badge" id="current-date-label">Loading...</span>
+          <button class="btn btn-outline btn-sm" id="btn-copy-link" title="Copy direct link to this date">Share Day</button>
+        </div>
+      </div>
+
+      <div class="toolbar filter-bar">
+        <input type="search" id="search-input" class="search-input" placeholder="Search headlines, RBI, appointments, schemes..." />
+        <select id="exam-filter" class="select-input" aria-label="Filter by Exam">
+          <option value="All">All Exams (Bank + SSC)</option>
+          <option value="Bank">Bank Only</option>
+          <option value="SSC">SSC Only</option>
+          <option value="Both">High Priority (Both)</option>
+        </select>
+        <button class="btn btn-outline btn-sm" id="btn-saved-only" aria-pressed="false">★ Saved (<span id="saved-count">0</span>)</button>
+      </div>
+
+      <div class="category-chips" id="category-chips"></div>
+      <div class="status-bar" id="daily-status"></div>
+      <div id="daily-cards" class="cards-grid"></div>
+    </section>
+
+    <section id="view-monthly" class="view">
+      <div class="section-header">
+        <h1>Monthly Current Affairs Compilations</h1>
+        <p class="muted">Auto-compiled at the end of every month, grouped by exam category with downloadable revision PDFs.</p>
+      </div>
+
+      <div id="monthly-list" class="monthly-grid"></div>
+
+      <div id="monthly-reader" class="monthly-reader hidden">
+        <div class="reader-header">
+          <button class="btn btn-secondary btn-sm" id="btn-back-months">&larr; All Months</button>
+          <div class="reader-title-group">
+            <h2 id="reader-month-title">Month</h2>
+            <a id="reader-pdf-btn" class="btn btn-primary btn-sm" href="#" download>Download PDF</a>
+          </div>
+        </div>
+        <div id="reader-highlights" class="highlights-box hidden"></div>
+        <div id="reader-content"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong id="footer-brand">GAflashcard</strong> &mdash; <span id="footer-note">100% Automated Daily Current Affairs for IBPS, SBI, RBI &amp; SSC Exams</span></p>
+      <p class="muted small">Updated automatically every morning via GitHub Actions &amp; Gemini AI.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

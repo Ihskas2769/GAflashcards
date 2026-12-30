@@ -1,0 +1,45 @@
+{
+  "month": "2026-12",
+  "label": "December 2026",
+  "generated_at_ist": "2026-12-30T22:37:02.758189+05:30",
+  "days_covered": 1,
+  "total_items": 2,
+  "pdf_path": "pdfs/2026-12.pdf",
+  "top_highlights": [],
+  "categories": {
+    "Banking & Economy": [
+      {
+        "id": "starter-sample-banking",
+        "headline": "[Starter Sample] Welcome to GAflashcard — Automated Daily Bank & SSC News",
+        "category": "Banking & Economy",
+        "exam_tag": "Both",
+        "bullets": [
+          "This starter card confirms your GitHub Pages website is working properly.",
+          "Go to GitHub Actions and click 'Run workflow' on 'Daily Bank & SSC News Update' to replace this with live Gemini-curated news.",
+          "Every morning at 7:00 AM IST, new flashcards are added automatically without overwriting past dates."
+        ],
+        "static_gk": "Tip: Rename your website anytime by editing 'siteName' inside config.json.",
+        "source": "GAflashcard Setup",
+        "url": "",
+        "date": "2026-12-30"
+      }
+    ],
+    "RBI & Finance": [
+      {
+        "id": "starter-sample-monthly",
+        "headline": "[Starter Sample] Automatic End-of-Month Compilation & PDF Capsule",
+        "category": "RBI & Finance",
+        "exam_tag": "Bank",
+        "bullets": [
+          "On the 1st of every month at 7:30 AM IST, all daily news from the previous month is compiled automatically.",
+          "Switch to the 'Monthly Capsules' tab above to view the online digest or download the auto-generated PDF.",
+          "Use the date picker or ?date=YYYY-MM-DD link to revisit or share any specific day's flashcards."
+        ],
+        "static_gk": "Bookmark cards with the star (☆) icon to filter your saved revision items.",
+        "source": "GAflashcard Setup",
+        "url": "",
+        "date": "2026-12-30"
+      }
+    ]
+  }
+}

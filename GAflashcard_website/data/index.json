@@ -1,0 +1,15 @@
+{
+  "daily_dates": [
+    "2026-12-30"
+  ],
+  "monthly_compilations": [
+    {
+      "month": "2026-12",
+      "label": "December 2026",
+      "total_items": 2,
+      "days_covered": 1,
+      "pdf_path": "pdfs/2026-12.pdf"
+    }
+  ],
+  "last_updated_ist": "2026-12-30T22:37:02.758561+05:30"
+}
